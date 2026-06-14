@@ -16,7 +16,8 @@
   ],
   "scripts": {
     "build": "vite build && tsc --emitDeclarationOnly",
-    "dev": "vite build --watch"
+    "dev": "vite build --watch",
+    "lint": "eslint ."
   },
   "peerDependencies": {
     "react": "^19.0.0",
@@ -47,10 +48,14 @@
     "zod": "^4.4.3"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^6.0.2",
+    "eslint": "^10.3.0",
+    "globals": "^17.6.0",
     "typescript": "^6.0.0",
+    "typescript-eslint": "^8.59.2",
     "vite": "^8.0.0",
     "vite-plugin-dts": "^4.0.0"
   }
